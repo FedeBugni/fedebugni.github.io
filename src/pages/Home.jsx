@@ -23,7 +23,7 @@ const Home = () => {
   return (
     <div>
       <Hero />
-      <div className="home-container">
+      <div className="container">
         <Link to="/tempio" className="div-home">
           <picture>
             <source media="(max-width: 730px)" srcSet={tempioMBL} />
