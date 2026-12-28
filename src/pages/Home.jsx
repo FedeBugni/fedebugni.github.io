@@ -50,7 +50,7 @@ const Home = () => {
           <Link to="/giudizio" className="div-home2-img1">
             <LazyImage src={giudizio} alt="giudizio" />
             <div className="overlay">
-              <h1>Il Giudizio</h1>
+              <h1>Giudizio</h1>
               <p>Cascina Cappuccina - Melegnano</p>
             </div>
           </Link>

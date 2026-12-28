@@ -25,6 +25,17 @@ const Giudizio = () => {
           </p>
         </div>
       </div>
+
+      <div className="video">
+        <iframe
+          width="100%"
+          height="100%"
+          src="https://www.youtube.com/embed/s3U7_M2PswU?si=GFYFtcjF-hvOO47H&controls=0&showinfo=0&rel=0&modestbranding=1&autoplay=1"
+          allow="autoplay"
+          frameBorder="0"
+        ></iframe>
+      </div>
+
       <div className="img1">
         <picture>
           <source media="(max-width: 730px)" srcSet={giudizioMBL} />
