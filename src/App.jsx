@@ -10,6 +10,7 @@ import Sorgente from "./pages/Sorgente.jsx";
 import Armature from "./pages/Armature.jsx";
 import Lcmd from "./pages/Lcmd.jsx";
 import MuovoMusica from "./pages/MuovoMusica.jsx";
+import FlussoOleografico from "./pages/FlussoOleografico.jsx";
 import NoPage from "./pages/NoPage.jsx";
 import Footer from "./Components/Footer/Footer.jsx";
 import ScrollToTop from "./Components/ScrollToTop";
@@ -30,6 +31,7 @@ const App = () => {
         <Route path="/armature" element={<Armature />} />
         <Route path="/lcmd" element={<Lcmd />} />
         <Route path="/muovoMusica" element={<MuovoMusica />} />
+        <Route path="/FlussoOleografico" element={<FlussoOleografico />} />
         <Route path="*" element={<NoPage />} />
       </Routes>
       <Footer />
