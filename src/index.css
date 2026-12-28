@@ -156,6 +156,18 @@ a {
   height: auto;
 }
 
+.img3 {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.img3 img {
+  width: 100%;
+  height: auto;
+}
+
 .video {
   width: 100%;
   height: auto;
@@ -166,11 +178,13 @@ a {
 /* MOBILE E TABLET */
 
 @media screen and (max-width: 730px) {
-  .testo {
-    grid-template-columns: 1fr;
+  .container {
+    gap: 0.75rem;
+    margin-top: 0;
+    margin-bottom: 0;
   }
 
-  .img2 {
+  .testo {
     grid-template-columns: 1fr;
   }
 
@@ -216,13 +230,13 @@ a {
     height: min(70vh, 700px);
   }
 
-  .container {
+  .img2 {
+    grid-template-columns: 1fr;
     gap: 0.75rem;
-    margin-top: 0;
-    margin-bottom: 0;
   }
 
-  .img2 {
+  .img3 {
+    grid-template-columns: 1fr;
     gap: 0.75rem;
   }
 
